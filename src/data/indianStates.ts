@@ -1,0 +1,57 @@
+import type { SoilSampleType } from '../types/models';
+
+export const INDIAN_STATES: string[] = [
+  'Andhra Pradesh',
+  'Arunachal Pradesh',
+  'Assam',
+  'Bihar',
+  'Chhattisgarh',
+  'Goa',
+  'Gujarat',
+  'Haryana',
+  'Himachal Pradesh',
+  'Jharkhand',
+  'Karnataka',
+  'Kerala',
+  'Madhya Pradesh',
+  'Maharashtra',
+  'Manipur',
+  'Meghalaya',
+  'Mizoram',
+  'Nagaland',
+  'Odisha',
+  'Punjab',
+  'Rajasthan',
+  'Sikkim',
+  'Tamil Nadu',
+  'Telangana',
+  'Tripura',
+  'Uttar Pradesh',
+  'Uttarakhand',
+  'West Bengal',
+  'Andaman & Nicobar Islands',
+  'Chandigarh',
+  'Dadra & Nagar Haveli and Daman & Diu',
+  'Delhi',
+  'Jammu & Kashmir',
+  'Ladakh',
+  'Lakshadweep',
+  'Puducherry',
+];
+
+export const SOIL_SAMPLE_TYPES: SoilSampleType[] = [
+  'Alluvial Soil',
+  'Black Cotton Soil',
+  'Red Loamy Soil',
+  'Laterite Soil',
+  'Sandy Soil',
+  'Clayey Soil',
+  'Loamy Soil',
+];
+
+export const TIME_SLOTS: string[] = [
+  '09:00 AM - 11:00 AM',
+  '11:00 AM - 01:00 PM',
+  '02:00 PM - 04:00 PM',
+  '04:00 PM - 05:30 PM',
+];

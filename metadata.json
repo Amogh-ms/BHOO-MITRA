@@ -1,0 +1,6 @@
+{
+  "name": "BHOO-MITRA",
+  "description": "Digital Soil Testing Appointment & Report Access Portal for Indian Farmers — Multilingual soil testing booking, status tracking, digital soil health reports, nearby testing centres map, and AI agriculture assistant.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
